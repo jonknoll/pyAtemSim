@@ -1,16 +1,15 @@
 # pyAtemSim
 ## ATEM Switcher Simulator in Python
 
+## Getting Started:
+* From command line type: ```python pyAtemSim.py```
+* Type ```python pyAtemSim.py --help``` for command line options
+
 ## Current features:
 * Simulates an ATEM Television Studio HD but maybe more over time.
 * Supports the Blackmagic ATEM software (so you can try the software without hardware
 * Supports multiple simultaneous clients
 * Reads a configuration file from the ATEM software (partially implemented)
-
-## Getting Started:
-* Download this repo
-* From command line type: python atem_server.py
-* Type atem_server.py --help for command line options
 
 ## Useful Links:
 ### Documentation:
